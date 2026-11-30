@@ -23,14 +23,12 @@ explains itself with facts, and never assumes a write worked. It's not a chatbot
 
 ```mermaid
 flowchart LR
-    R["📥 Recommendation<br/>buy 800"] --> F["🔎 Facts<br/>stock · sales · POs<br/>supplier · budget · space"]
-    F --> C["🧮 Calculate<br/>deterministic need<br/>+ hard caps"]
-    C --> D["🧠 Decide<br/>LLM: ACCEPT · MODIFY<br/>REJECT · INVESTIGATE"]
-    D --> V["🛡️ Validate<br/>limits + grounded<br/>explanation"]
-    V --> H{{"👤 Buyer<br/>approve · change · reject"}}
-    H --> X["🏭 ERP<br/>draft → re-read → submit → re-read"]
-    X --> OK["✅ Verified order"]
-    H -. reason .-> L["📚 Lesson<br/>for next time"]
+    R["📥 buy 800?"] --> C["🧮 Recompute<br/>need + limits"]
+    C --> D["🧠 LLM<br/>decides"]
+    D --> V["🛡️ Validate"]
+    V --> H{{"👤 Buyer<br/>approves"}}
+    H --> X["🏭 ERP order<br/>+ read-back"]
+    X --> OK["✅ Verified"]
 ```
 
 ## ✨ What you get
