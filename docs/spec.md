@@ -13,6 +13,22 @@
 
 ---
 
+## Related pages and documents
+
+| What | Link |
+|---|---|
+| This spec as a readable page | https://claude.ai/artifact/CYqRRESFE4rAKx8zuAajDn |
+| Architecture diagram and product explainer | https://claude.ai/artifact/HqUGWZ4mPW4xfQ9CxJRozE |
+| Audit and improvement plan (page) | https://claude.ai/artifact/CsGwz1DvPQkRVP28rz6MHQ |
+| Audit and improvement plan (source) | `docs/audit-and-improvement-plan.md` |
+| Product vision and discussion notes | `docs/product-vision.md` |
+| Scenario 1 design | `docs/scenario-1.md` |
+| Original assignment brief | `AI Buyer Agent — Assignment.pdf` (repo root) |
+
+The claude.ai pages are private to the author until shared from each page's Share menu.
+
+---
+
 ## 1. Summary
 
 We are turning an assignment prototype into a sellable product: a plug-and-play **AI supervisor for purchasing decisions**. It connects to a company's data and its existing recommendation engine, reviews every buying decision with deterministic maths, places and verifies safe orders within limits the customer sets, and sends only real exceptions to a human buyer with the evidence.
@@ -196,7 +212,7 @@ Webhooks --------+                                             v                
                     Shared: memory . policy . forecast model . evaluation . audit trail . observability
 ```
 
-A visual version is in the architecture artifact linked from `docs/`.
+A visual version: https://claude.ai/artifact/HqUGWZ4mPW4xfQ9CxJRozE
 
 ### 7.2 Components
 
